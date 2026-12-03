@@ -120,11 +120,11 @@ class TrackedField extends Hidden
         return [
             SchemaHelper::labelField([
                 'label' => 'Name',
-                'help' => 'The name of this field displayed only to you',
+                'instructions' => 'The name of this field displayed only to you',
             ]),
             SchemaHelper::selectField([
                 'label' => 'Field',
-                'help' => 'Select the tracked field',
+                'instructions' => 'Select the tracked field',
                 'name' => 'valueSource',
                 'options' => [
                     [ 'label' => 'Landing Page URL', 'value' => 'absoluteLandingUrl' ],
@@ -136,7 +136,7 @@ class TrackedField extends Hidden
             ]),
             SchemaHelper::selectField([
                 'label' => 'Query Parameter',
-                'help' => 'Select the name (key) of the tracked query parameter. (Add more in the UTM Tracker plugin settings)',
+                'instructions' => 'Select the name (key) of the tracked query parameter. (Add more in the UTM Tracker plugin settings)',
                 'name' => 'queryParameter',
                 'options' => [
                     ['label' => 'Select a query parameter', 'value' => ''],
@@ -151,7 +151,7 @@ class TrackedField extends Hidden
             ]),
             SchemaHelper::variableTextField([
                 'label' => 'Default Value',
-                'help' => 'Entering a default value will place the value in the field when the tracked field value is empty.',
+                'instructions' => 'Entering a default value will place the value in the field when the tracked field value is empty.',
                 'name' => 'defaultValue',
             ]),
         ];
